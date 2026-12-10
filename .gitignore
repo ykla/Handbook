@@ -236,3 +236,7 @@ $RECYCLE.BIN/
 /en
 /script
 /translation-methodology
+
+# 翻译工作区（方法论中间产物，不入库）
+.work/
+/.mimosa
