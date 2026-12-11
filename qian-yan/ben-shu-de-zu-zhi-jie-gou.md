@@ -18,11 +18,11 @@
 
 涵盖使用 FreeBSD 创新的“Ports”和标准二进制包来安装第三方软件的方法。
 
-**[X Window 系统](../di-5-zhang-xwindow-xi-tong/5.1.-gai-shu.md)**
+**[X Window 系统](../di-5-zhang-x-window-xi-tong/5.1.-gai-shu.md)**
 
 介绍 X Window 系统，并说明如何在 FreeBSD 上使用 X11。还介绍常见的桌面环境，如 KDE 和 GNOME。
 
-**[FreeBSD 中的 Wayland](../di-6-zhang-freebsd-zhong-de-wayland/6.1.-wayland-jian-jie.md)**
+**[FreeBSD 中的 Wayland](../di-6-zhang-freebsd-zhong-wayland/6.1.-gai.shu.md)**
 
 介绍 Wayland 显示服务器以及如何在 FreeBSD 上使用 Wayland。还介绍常见的混成器，如 Wayfire、Hikari 和 Sway。
 
@@ -50,11 +50,11 @@
 
 说明了什么是 WINE 以及详细的安装教程。还介绍了 WINE 的工作原理、如何安装 GUI 助手、如何在 FreeBSD 上运行 Windows® 应用程序，并提供了其他技巧和解决方案。
 
-**[配置与优化](../di-14-zhang-pei-zhi-yu-you-hua/14.1.-gai-shu.md)**
+**[配置与优化](../di-14-zhang-pei-zhi-fu-wu-ri-zhi-yu-dian-yuan-guan-li/14.1.-gai-shu.md)**
 
 说明了系统管理员可用于调整 FreeBSD 系统以获得最佳性能的各种参数。还介绍了 FreeBSD 中使用的各种配置文件以及它们的位置。
 
-**[FreeBSD 的引导过程](../di-15-zhang-freebsd-de-yin-dao-guo-cheng/15.1.-gai-shu.md)**
+**[FreeBSD 的引导过程](../di-15-zhang-freebsd-yin-dao-guo-cheng/15.1.-gai-shu.md)**
 
 说明了 FreeBSD 引导过程，并解释了如何通过配置选项控制此过程。
 
@@ -62,7 +62,7 @@
 
 说明了许多可用于帮助保持 FreeBSD 系统安全的工具，包括 Kerberos、IPsec 和 OpenSSH。
 
-**[jail 与容器](../di-17-zhang-jail/17.1.-gai-shu.md)**
+**[jail 与容器](../di-17-zhang-jail-yu-rong-qi/17.1.-gai-shu.md)**
 
 介绍了 jail 框架，以及 jail 相较于 FreeBSD 传统 chroot 支持所做的改进。
 
@@ -82,7 +82,7 @@
 
 说明了在 FreeBSD 中什么是 GEOM 框架，以及如何配置各个受支持的 RAID 级别。
 
-**[Z 文件系统（ZFS）](../di-23-zhang-z-wen-jian-xi-tong-zfs/23.1.-shi-shi-mo-shi-zfs-yu-zhong-bu-tong.md)**
+**[Z 文件系统（ZFS）](../di-23-zhang-z-wen-jian-xi-tong-zfs/23.1.-shi.shen.me.shi.zfs.yu.zhong.bu.tong.md)**
 
 说明了 OpenZFS 存储平台，并提供了在 FreeBSD 下运行 OpenZFS 的快速入门指南和高级主题信息。
 
@@ -94,7 +94,7 @@
 
 说明了虚拟化系统提供的内容，以及如何在 FreeBSD 中使用虚拟化。
 
-**[本地化——i18n/L10n 的使用和设置](../di-26-zhang-ben-di-hua-i18nl10n-de-shi-yong-he-she-zhi/26.1.-gai-shu.md)**
+**[本地化——i18n/L10n 的使用和设置](../di-26-zhang-ben-di-hua-i18n-l10n-shi-yong-he-she-zhi/26.1.-gai-shu.md)**
 
 说明了如何配置 FreeBSD 使用除英语以外的其他语言，涵盖系统和应用程序级别的本地化。
 
@@ -130,18 +130,18 @@
 
 介绍许多网络主题，包括在局域网上与其他计算机共享互联网连接、高级路由主题、无线网络、蓝牙、ATM、IPv6 等。
 
-**[获取 FreeBSD](../fu-lu-a.-huo-qu-freebsd/a.1.-jing-xiang-zhan.md)**
+**[获取 FreeBSD](../fu-lu-a-huo-qu-freebsd/a.1.-jing-xiang-zhan.md)**
 
 列出了获取 FreeBSD CD-ROM 或 DVD 介质的多种来源，以及互联网上可下载并安装 FreeBSD 的多个站点。
 
-**[书目](../fu-lu-b.-shu-mu/b.1.-freebsd-xiang-guan-shu-ji.md)**
+**[书目](../fu-lu-b-shu-mu/b.1.-freebsd-xiang-guan-shu-ji.md)**
 
 本书涉及许多不同主题，读者可能希望获得更详细的解释。书目列出了许多在正文中引用的优秀书籍。
 
-**[网络资源](../fu-lu-c.-wang-luo-zi-yuan/c.1.-wang-zhan.md)**
+**[网络资源](../fu-lu-c-wang-luo-zi-yuan/c.1.-wang-zhan.md)**
 
 介绍了 FreeBSD 用户可以提出问题并就 FreeBSD 进行技术交流的众多论坛。
 
-**[OpenPGP 密钥](../fu-lu-d.-openpgp-mi-yue/d.1.-guan-fang-cheng-yuan.md)**
+**[OpenPGP 密钥](../fu-lu-d-openpgp-mi-yao/d.1.-guan-fang-cheng-yuan.md)**
 
 列出了几位 FreeBSD 开发人员的 PGP 指纹。
