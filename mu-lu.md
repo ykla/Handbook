@@ -1,4 +1,4 @@
-# 目录
+# Table of contents
 
 * [FreeBSD 中文手册](README.md)
 * [编辑日志](CHANGELOG.md)
@@ -152,7 +152,7 @@
 * [13.2.WINE 概述和概念](di-13-zhang-wine/13.2.-wine-gai-shu-he-gai-nian.md)
 * [13.3.在 FreeBSD 上安装 WINE](di-13-zhang-wine/13.3.-zai-freebsd-shang-an-zhuang-wine.md)
 * [13.4.在 FreeBSD 上运行第一个 WINE 程序](di-13-zhang-wine/13.4.-zai-freebsd-shang-yun-hang-di-yi-ge-wine-cheng-xu.md)
-* [13.5.配置 WINE 安装程序](di-13-zhang-wine/13.5.-pei-zhi-wine-an-zhuang.md)
+* [13.5.配置 WINE 安装](di-13-zhang-wine/13.5.-pei-zhi-wine-an-zhuang.md)
 * [13.6.WINE 图形化用户管理界面](di-13-zhang-wine/13.6.-wine-tu-xing-guan-li-yong-hu-jie-mian.md)
 * [13.7.多用户 FreeBSD 与 WINE](di-13-zhang-wine/13.7.-freebsd-duo-yong-hu-yu-wine.md)
 * [13.8.FreeBSD 上的 WINE 常见问题](di-13-zhang-wine/13.8.-wine-yu-freebsd-faq.md)
@@ -175,7 +175,7 @@
 
 * [15.1.概述](di-15-zhang-freebsd-de-yin-dao-guo-cheng/15.1.-gai-shu.md)
 * [15.2.FreeBSD 的引导过程](di-15-zhang-freebsd-de-yin-dao-guo-cheng/15.2.-freebsd-de-yin-dao-guo-cheng.md)
-* [15.3.Device Hints](di-15-zhang-freebsd-de-yin-dao-guo-cheng/15.3.-device-hints.md)
+* [15.3.设备提示](di-15-zhang-freebsd-de-yin-dao-guo-cheng/15.3.-device-hints.md)
 * [15.4.关机流程](di-15-zhang-freebsd-de-yin-dao-guo-cheng/15.4.-guan-ji-liu-cheng.md)
 
 ## 第 16 章 安全
@@ -220,7 +220,7 @@
 
 * [18.1.概述](di-18-zhang-oci-rong-qi/18.1.-gai-shu.md)
 * [18.2.容器镜像命名和标签](di-18-zhang-oci-rong-qi/18.2.-rong-qi-jing-xiang-ming-ming-he-biao-qian.md)
-* [18.3.官方镜像存储库位置](di-18-zhang-oci-rong-qi/18.3.-guan-fang-jing-xiang-cun-chu-ku-wei-zhi.md)
+* [18.3.官方注册表位置](di-18-zhang-oci-rong-qi/18.3.-guan-fang-jing-xiang-cun-chu-ku-wei-zhi.md)
 * [18.4.Podman 简介](di-18-zhang-oci-rong-qi/18.4.-podman-jian-jie.md)
 * [18.5.为 Podman 容器准备系统](di-18-zhang-oci-rong-qi/18.5.-wei-podman-rong-qi-zhun-bei-xi-tong.md)
 * [18.6.安装 Podman](di-18-zhang-oci-rong-qi/18.6.-an-zhuang-podman.md)
@@ -278,8 +278,8 @@
 * [22.3.RAID1——镜像](di-22-zhang-geom-mo-kuai-hua-ci-pan-zhuan-huan-kuang-jia/22.3.-raid1-jing-xiang.md)
 * [22.4.RAID3——带有专用奇偶校验的字节级条带](di-22-zhang-geom-mo-kuai-hua-ci-pan-zhuan-huan-kuang-jia/22.4.-raid3-dai-you-zhuan-yong-qi-ou-xiao-yan-de-zi-jie-ji-tiao-dai.md)
 * [22.5.软件 RAID 设备](di-22-zhang-geom-mo-kuai-hua-ci-pan-zhuan-huan-kuang-jia/22.5.-ruan-jian-raid-she-bei.md)
-* [22.6.GEOM Gate 网络设备](di-22-zhang-geom-mo-kuai-hua-ci-pan-zhuan-huan-kuang-jia/22.6.-geom-gate-wang-luo-she-bei.md)
-* [22.7.为磁盘设备添加卷标](di-22-zhang-geom-mo-kuai-hua-ci-pan-zhuan-huan-kuang-jia/22.7.-wei-ci-pan-she-bei-tian-jia-juan-biao.md)
+* [22.6.GEOM Gate 网络](di-22-zhang-geom-mo-kuai-hua-ci-pan-zhuan-huan-kuang-jia/22.6.-geom-gate-wang-luo-she-bei.md)
+* [22.7.为磁盘设备添加标签](di-22-zhang-geom-mo-kuai-hua-ci-pan-zhuan-huan-kuang-jia/22.7.-wei-ci-pan-she-bei-tian-jia-juan-biao.md)
 * [22.8.通过 GEOM 实现 UFS 日志](di-22-zhang-geom-mo-kuai-hua-ci-pan-zhuan-huan-kuang-jia/22.8.-tong-guo-geom-shi-xian-ufs-ri-zhi.md)
 
 ## 第 23 章 Z 文件系统（ZFS）
@@ -385,7 +385,7 @@
 * [33.2.inetd 超级服务器](di-33-zhang-wang-luo-fu-wu-qi/33.2.-inetd-chao-ji-fu-wu-qi.md)
 * [33.3.网络文件系统（NFS）](di-33-zhang-wang-luo-fu-wu-qi/33.3.-wang-luo-wen-jian-xi-tong-nfs.md)
 * [33.4.网络信息系统（NIS）](di-33-zhang-wang-luo-fu-wu-qi/33.4.-wang-luo-xin-xi-xi-tong-nis.md)
-* [33.5.轻型目录访问协议（LDAP）](di-33-zhang-wang-luo-fu-wu-qi/33.5.-qing-xing-mu-lu-fang-wen-xie-yi-ldap.md)
+* [33.5.轻量级目录访问协议（LDAP）](di-33-zhang-wang-luo-fu-wu-qi/33.5.-qing-xing-mu-lu-fang-wen-xie-yi-ldap.md)
 * [33.6.动态主机配置协议（DHCP）](di-33-zhang-wang-luo-fu-wu-qi/33.6.-dong-tai-zhu-ji-she-zhi-xie-yi-dhcp.md)
 * [33.7.域名系统（DNS）](di-33-zhang-wang-luo-fu-wu-qi/33.7.-yu-ming-xi-tong-dns.md)
 * [33.8.零配置网络（mDNS/DNS-SD）](di-33-zhang-wang-luo-fu-wu-qi/33.8.-ling-pei-zhi-wang-luo.md)
@@ -433,7 +433,7 @@
 * [B.1.FreeBSD 相关书籍](fu-lu-b.-shu-mu/b.1.-freebsd-xiang-guan-shu-ji.md)
 * [B.2.安全性参考文献](fu-lu-b.-shu-mu/b.2.-an-quan-xing-can-kao-wen-xian.md)
 * [B.3.UNIX 历史](fu-lu-b.-shu-mu/b.3.-unix-li-shi.md)
-* [B.4.期刊、学报与杂志](fu-lu-b.-shu-mu/b.4.-kai-fa-zhi-nan.md)
+* [B.4.期刊、学报与杂志](fu-lu-b.-shu-mu/b.4.-qi-kan-xue-bao-yu-za-zhi.md)
 
 ## 附录 C.网络资源
 

@@ -1,6 +1,6 @@
 # 本书的组织结构
 
-全书在逻辑上分为五个独立的部分。第一部分是 **快速开始**，涵盖 FreeBSD 的安装和基本用法。期望读者按顺序阅读这些章节（可跳过熟悉的话题）。第二部分是 **常见任务**，涵盖一些 FreeBSD 的常用功能。第二及后续所有部分都可以不按顺序阅读。每章都以简洁的概述开头，说明该章涵盖的内容以及读者应该已经了解的知识。这样设计是为了让跳读的读者也能够找到感兴趣的章节。第三部分是 **系统管理**，涵盖管理主题。第四部分是 **网络通讯**，涵盖网络和服务器主题。第五部分是包含参考信息的附录。
+全书在逻辑上分为五个独立的部分。第一部分是 **快速开始**，涵盖 FreeBSD 的安装和基本用法。期望读者按顺序阅读这些章节（可跳过熟悉的话题）。第二部分是 **常见任务**，涵盖一些 FreeBSD 的常用功能。本部分及后续各部分都可以不按顺序阅读。每章都以简洁的概述开头，说明该章涵盖的内容以及读者应该已经了解的知识。这样设计是为了让跳读的读者也能够找到感兴趣的章节。第三部分是 **系统管理**，涵盖管理主题。第四部分是 **网络通讯**，涵盖网络和服务器主题。第五部分是包含参考信息的附录。
 
 **[简介](../di-1-zhang-jian-jie/1.1.-gai-shu.md)**
 
@@ -12,7 +12,7 @@
 
 **[FreeBSD 基础](../di-3-zhang-freebsd-ji-chu/3.1.-gai-shu.md)**
 
-涵盖 FreeBSD 操作系统的基础命令和功能。如果你熟悉 Linux® 或其他版本的 UNIX®，那么你可以跳过本章节。
+涵盖 FreeBSD 操作系统的基础命令和功能。如果你熟悉 Linux® 或其他 UNIX® 变体，那么可以跳过本章。
 
 **[安装应用程序：软件包和 Ports](../di-4-zhang-an-zhuang-ying-yong-cheng-xu-ruan-jian-bao-he-ports/4.1.-gai-shu.md)**
 
@@ -40,7 +40,7 @@
 
 **[打印](../di-11-zhang-da-yin/11.1.-kuai-su-ru-men.md)**
 
-说明在 FreeBSD 上管理打印机，包括有关横幅页面、打印机记账和初始设置的信息。
+介绍如何在 FreeBSD 上管理打印机，包括横幅页面、打印记账和初始设置的信息。
 
 **[Linux® 二进制兼容层](../di-12-zhang-linux-er-jin-zhi-jian-rong-ceng/12.1.-gai-shu.md)**
 
@@ -48,7 +48,7 @@
 
 **[WINE](../di-13-zhang-wine/13.1.-gai-shu.md)**
 
-说明了什么是 WINE 以及详细的安装教程。还介绍了 WINE 的操作方式，如何安装 GUI 助手，如何在 FreeBSD 上运行 Windows® 应用程序，并包含了其他注意事项和解决方案。
+说明了什么是 WINE 以及详细的安装教程。还介绍了 WINE 的工作原理、如何安装 GUI 助手、如何在 FreeBSD 上运行 Windows® 应用程序，并提供了其他技巧和解决方案。
 
 **[配置与优化](../di-14-zhang-pei-zhi-yu-you-hua/14.1.-gai-shu.md)**
 
@@ -64,7 +64,7 @@
 
 **[jail 与容器](../di-17-zhang-jail/17.1.-gai-shu.md)**
 
-说明了 FreeBSD 中 jail 框架的功能，以及 jail 相较于传统的 chroot 所做的改进。
+介绍了 jail 框架，以及 jail 相较于 FreeBSD 传统 chroot 支持所做的改进。
 
 **[强制访问控制](../di-19-zhang-qiang-zhi-fang-wen-kong-zhi/19.1.-gai-shu.md)**
 
@@ -72,7 +72,7 @@
 
 **[安全事件审计](../di-20-zhang-an-quan-shi-jian-shen-ji/20.1.-gai-shu.md)**
 
-说明了什么是 FreeBSD 事件审计，如何安装、配置，以及如何检查和监控审计日志。
+说明了什么是 FreeBSD 事件审计，如何安装、配置，以及如何检查和监控审计跟踪记录。
 
 **[存储](../di-21-zhang-cun-chu/21.1.-gai-shu.md)**
 
@@ -80,11 +80,11 @@
 
 **[GEOM：模块化磁盘转换框架](../di-22-zhang-geom-mo-kuai-hua-ci-pan-zhuan-huan-kuang-jia/22.1.-gai-shu.md)**
 
-说明了在 FreeBSD 中什么是 GEOM 框架，以及如何配置各种受支持级别的 RAID。
+说明了在 FreeBSD 中什么是 GEOM 框架，以及如何配置各个受支持的 RAID 级别。
 
 **[Z 文件系统（ZFS）](../di-23-zhang-z-wen-jian-xi-tong-zfs/23.1.-shi-shi-mo-shi-zfs-yu-zhong-bu-tong.md)**
 
-说明了 Z 文件系统，并提供了在 FreeBSD 下运行 ZFS 的快速入门指南和高级主题信息。
+说明了 OpenZFS 存储平台，并提供了在 FreeBSD 下运行 OpenZFS 的快速入门指南和高级主题信息。
 
 **[其他文件系统](../di-24-zhang-qi-ta-wen-jian-xi-tong/24.1.-gai-shu.md)**
 
@@ -100,7 +100,7 @@
 
 **[FreeBSD 更新与升级](../di-27-zhang-freebsd-geng-xin-yu-sheng-ji/27.1.-gai-shu.md)**
 
-解释了 FreeBSD-STABLE、FreeBSD-CURRENT 和 FreeBSD-RELEASE 间的区别。说明了哪些用户可以从跟踪开发系统中获益，并概述了该过程。涵盖了几种将系统更新到最新安全发行版本的方法。
+解释了 FreeBSD-STABLE、FreeBSD-CURRENT 和 FreeBSD-RELEASE 间的区别。说明了哪些用户可以从跟踪开发系统中获益，并概述了该过程。涵盖将系统更新到最新安全发行版的方法。
 
 **[DTrace](../di-28-zhang-dtrace/28.1.-gai-shu.md)**
 
@@ -116,7 +116,7 @@
 
 **[电子邮件](../di-32-zhang-dian-zi-you-jian/32.1.-gai-shu.md)**
 
-介绍了电子邮件服务器的构成和组件，并深入探讨了最受欢迎的邮件服务器软件：sendmail 的简单配置话题。
+介绍了电子邮件服务器的各个组件，并深入探讨最常用的邮件服务器软件 sendmail 的简单配置。
 
 **[网络服务器](../di-33-zhang-wang-luo-fu-wu-qi/33.1.-gai-shu.md)**
 
@@ -132,15 +132,15 @@
 
 **[获取 FreeBSD](../fu-lu-a.-huo-qu-freebsd/a.1.-jing-xiang-zhan.md)**
 
-列出了获取 FreeBSD 光盘和 DVD 的多种方法，以及多个能让你在互联网上下载并安装 FreeBSD 的网站。
+列出了获取 FreeBSD CD-ROM 或 DVD 介质的多种来源，以及互联网上可下载并安装 FreeBSD 的多个站点。
 
 **[书目](../fu-lu-b.-shu-mu/b.1.-freebsd-xiang-guan-shu-ji.md)**
 
-由于本书涉及许多不同主题，你可能需要对某些主题的进一步解释。书目列出了许多在文中引用的优秀书籍。
+本书涉及许多不同主题，读者可能希望获得更详细的解释。书目列出了许多在正文中引用的优秀书籍。
 
 **[网络资源](../fu-lu-c.-wang-luo-zi-yuan/c.1.-wang-zhan.md)**
 
-介绍了供 FreeBSD 用户提出问题并参与有关 FreeBSD 的技术交流的论坛。
+介绍了 FreeBSD 用户可以提出问题并就 FreeBSD 进行技术交流的众多论坛。
 
 **[OpenPGP 密钥](../fu-lu-d.-openpgp-mi-yue/d.1.-guan-fang-cheng-yuan.md)**
 

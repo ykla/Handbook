@@ -2,11 +2,11 @@
 
 ## A.2.1. 介绍
 
-自 2020 年 12 月起，FreeBSD 以 git 作为主版本控制系统，用于存放 FreeBSD 所有基础源代码及文档。自 2021 年 4 月起，FreeBSD 以 git 作为唯一版本控制系统，用于存放 FreeBSD 全部 Ports。
+自 2020 年 12 月起，FreeBSD 以 git 作为主版本控制系统，用于存放 FreeBSD 基本系统的全部源代码及文档。自 2021 年 4 月起，FreeBSD 以 git 作为唯一版本控制系统，用于存放 FreeBSD 全部 Ports。
 
 > **注意**
 >
-> Git 主要是面向开发者的工具。普通用户可能更倾向于使用 `freebsd-update`（[“FreeBSD Update”](https://docs.freebsd.org/en/books/handbook/cutting-edge/#updating-upgrading-freebsdupdate)）来更新 FreeBSD 基本系统。
+> Git 通常是开发者的工具。用户可能更倾向于使用 `freebsd-update`（[“FreeBSD Update”](https://docs.freebsd.org/en/books/handbook/cutting-edge/#updating-upgrading-freebsdupdate)）来更新 FreeBSD 基本系统。
 
 本节介绍如何在 FreeBSD 系统上安装 Git，并用它创建 FreeBSD 源代码存储库的本地副本。
 
@@ -24,15 +24,15 @@ Git 可以通过 Ports 安装，也可以作为软件包安装：
 
 Git 使用 URL 来指代存储库。共有三个不同的存储库：`src` 存放 FreeBSD 系统源代码，`doc` 存放文档，`ports` 存放 FreeBSD Ports。三个存储库均可通过两种协议访问：HTTPS 和 SSH。例如，URL `https://git.FreeBSD.org/src.git` 指定的是 `src` 存储库的主分支，使用 `https` 协议。
 
-表 1. FreeBSD Git 存储库 URL 表
+**表 1. FreeBSD Git 存储库 URL 表**
 
 | 项目 | Git URL |
 | ---- | ------- |
-| 通过 HTTPS 访问只读 src 存储库 | [`https://git.FreeBSD.org/src.git`](https://git.freebsd.org/src.git) |
+| 通过 HTTPS 访问只读 src 存储库 | `https://git.FreeBSD.org/src.git` |
 | 通过 anon-ssh 访问只读 src 存储库 | `ssh://anongit@git.FreeBSD.org/src.git` |
-| 通过 HTTPS 访问只读 doc 存储库 | [`https://git.FreeBSD.org/doc.git`](https://git.freebsd.org/doc.git) |
+| 通过 HTTPS 访问只读 doc 存储库 | `https://git.FreeBSD.org/doc.git` |
 | 通过 anon-ssh 访问只读 doc 存储库 | `ssh://anongit@git.FreeBSD.org/doc.git` |
-| 通过 HTTPS 访问只读 Ports 存储库 | [`https://git.FreeBSD.org/ports.git`](https://git.freebsd.org/ports.git) |
+| 通过 HTTPS 访问只读 Ports 存储库 | `https://git.FreeBSD.org/ports.git` |
 | 通过 anon-ssh 访问只读 Ports 存储库 | `ssh://anongit@git.FreeBSD.org/ports.git` |
 
 项目成员维护的外部镜像同样可用，请参阅[外部镜像](#a.2.6.-外部镜像)一节。
@@ -43,7 +43,7 @@ Git 使用 URL 来指代存储库。共有三个不同的存储库：`src` 存�
 # git clone -o freebsd https://git.FreeBSD.org/src.git /usr/src
 ```
 
-`-o freebsd` 选项指定源头；按照 FreeBSD 文档惯例，源头默认为 `freebsd`。初始检出需要下载远程存储库的完整分支，可能耗时较长，请耐心等待。
+`-o freebsd` 选项指定 origin（源）；按照 FreeBSD 文档惯例，origin 默认为 `freebsd`。初始检出需要下载远程存储库的完整分支，可能耗时较长，请耐心等待。
 
 初始时，工作树包含 `main` 分支的源代码，对应 CURRENT。如需切换到 13-STABLE：
 
@@ -76,19 +76,19 @@ FreeBSD 项目使用 cgit 作为基于 Web 的存储库浏览器：<https://cgit
 Codeberg
 
 * doc: <https://codeberg.org/FreeBSD/freebsd-doc>
-* Ports: <https://codeberg.org/FreeBSD/freebsd-ports>
+* ports: <https://codeberg.org/FreeBSD/freebsd-ports>
 * src: <https://codeberg.org/FreeBSD/freebsd-src>
 
 GitHub
 
 * doc: <https://github.com/freebsd/freebsd-doc>
-* Ports: <https://github.com/freebsd/freebsd-ports>
+* ports: <https://github.com/freebsd/freebsd-ports>
 * src: <https://github.com/freebsd/freebsd-src>
 
 GitLab
 
 * doc: <https://gitlab.com/FreeBSD/freebsd-doc>
-* Ports: <https://gitlab.com/FreeBSD/freebsd-ports>
+* ports: <https://gitlab.com/FreeBSD/freebsd-ports>
 * src: <https://gitlab.com/FreeBSD/freebsd-src>
 
 ## A.2.7. 邮件列表

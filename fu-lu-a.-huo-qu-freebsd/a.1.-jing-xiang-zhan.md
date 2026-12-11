@@ -1,6 +1,6 @@
 # A.1.镜像站
 
-FreeBSD 项目的官方镜像站由项目集群管理员运维的多台机器组成，并通过 GeoDNS 将用户导向最近的可用镜像。目前的站点分布在澳大利亚、巴西、法国、日本（两个站点）、马来西亚、南非、瑞典、台湾、美国（加利福尼亚州——两个站点、伊利诺伊州——两个站点、新泽西州和华盛顿州）。
+FreeBSD 项目的官方镜像站由项目集群管理员运维的多台机器组成，并通过 GeoDNS 将用户导向最近的可用镜像站。目前的站点分布在澳大利亚、巴西、法国、日本（两个站点）、马来西亚、南非、瑞典、台湾、美国（加利福尼亚州——两个站点、伊利诺伊州——两个站点、新泽西州和华盛顿州）。
 
 官方镜像服务：
 
@@ -9,10 +9,10 @@ FreeBSD 项目的官方镜像站由项目集群管理员运维的多台机器组
 | **cgit.FreeBSD.org** | [https](https://cgit.freebsd.org/) | FreeBSD Git 存储库的 Web 界面。 |
 | **docs.FreeBSD.org** | [https](https://docs.freebsd.org/) | FreeBSD 文档门户。 |
 | **download.FreeBSD.org** | [https](https://download.freebsd.org/) [ftp](ftp://download.freebsd.org/pub/FreeBSD/) | 内容与 `ftp.FreeBSD.org` 相同，`ftp` 是旧名称；推荐使用 `download.FreeBSD.org`。 |
-| **git.FreeBSD.org** | git over `https` 和 `ssh` | 更多详情见[使用 Git](./a.2.-shi-yong-git.md)一节。 |
-| **pkg.FreeBSD.org** | [pkg(8)](https://man.freebsd.org/cgi/man.cgi?query=pkg&sektion=8&format=html) over `http` 和 `https` | [pkg(8)](https://man.freebsd.org/cgi/man.cgi?query=pkg&sektion=8&format=html) 程序使用的 FreeBSD 官方软件包存储库。 |
-| **vuxml.FreeBSD.org** / `www.VuXML.org` | [https](https://www.vuxml.org/) | FreeBSD 项目 VuXML 网页。`pkg audit` 从此服务获取漏洞列表。 |
-| `www.FreeBSD.org` | [https](https://www.freebsd.org/) | FreeBSD 网站。 |
+| **git.FreeBSD.org** | 可通过 `https` 和 `ssh` 使用 git | 更多详情见[使用 Git](./a.2.-shi-yong-git.md)一节。 |
+| **pkg.FreeBSD.org** | [pkg(8)](https://man.freebsd.org/cgi/man.cgi?query=pkg&sektion=8&format=html) 通过 `http` 和 `https` | [pkg(8)](https://man.freebsd.org/cgi/man.cgi?query=pkg&sektion=8&format=html) 程序使用的 FreeBSD 官方软件包存储库。 |
+| **vuxml.FreeBSD.org** / [**www.VuXML.org**](https://www.vuxml.org/) | [https](https://www.vuxml.org/) | FreeBSD 项目 VuXML 网页。`pkg audit` 从此服务获取漏洞列表。 |
+| [**www.FreeBSD.org**](https://www.freebsd.org/) | [https](https://www.freebsd.org/) | FreeBSD 网站。 |
 
 所有官方镜像站均支持 IPv4 和 IPv6。
 
@@ -74,7 +74,7 @@ FreeBSD 项目的官方镜像站由项目集群管理员运维的多台机器组
 | United Kingdom | ftp.uk.FreeBSD.org | [http](http://ftp.uk.freebsd.org/pub/FreeBSD) [httpv6](http://ftp.uk.freebsd.org/pub/FreeBSD) [ftp](ftp://ftp.uk.freebsd.org/pub/FreeBSD) [ftpv6](ftp://ftp.uk.freebsd.org/pub/FreeBSD) [rsync](rsync://ftp.uk.FreeBSD.org) [rsyncv6](rsync://ftp.uk.FreeBSD.org) |
 | | ftp2.uk.FreeBSD.org | [http](http://ftp2.uk.freebsd.org/pub/FreeBSD) [httpv6](http://ftp2.uk.freebsd.org/pub/FreeBSD) [https](https://ftp2.uk.freebsd.org/pub/FreeBSD) [httpsv6](https://ftp2.uk.freebsd.org/pub/FreeBSD) [ftp](ftp://ftp2.uk.freebsd.org/pub/FreeBSD) [ftpv6](ftp://ftp2.uk.freebsd.org/pub/FreeBSD) |
 | United States of America | ftp11.FreeBSD.org | [http](http://ftp11.freebsd.org/pub/FreeBSD) [httpv6](http://ftp11.freebsd.org/pub/FreeBSD) [ftp](ftp://ftp11.freebsd.org/pub/FreeBSD) [ftpv6](ftp://ftp11.freebsd.org/pub/FreeBSD) [rsync](rsync://ftp11.FreeBSD.org) [rsyncv6](rsync://ftp11.FreeBSD.org) |
-| | ftp14.FreeBSD.org | [ftp](ftp://ftp14.freebsd.org/pub/FreeBSD) [rsync](rsync://ftp14.FreeBSD.org) (Former official tier 1) |
+| | ftp14.FreeBSD.org | [ftp](ftp://ftp14.freebsd.org/pub/FreeBSD) [rsync](rsync://ftp14.FreeBSD.org) （原官方一级镜像） |
 | | ftp5.FreeBSD.org | [http](http://ftp5.freebsd.org/pub/FreeBSD) [httpv6](http://ftp5.freebsd.org/pub/FreeBSD) [ftp](ftp://ftp5.freebsd.org/pub/FreeBSD) [ftpv6](ftp://ftp5.freebsd.org/pub/FreeBSD) |
 
 社区镜像支持的协议列表最后更新于 2022-01-31，不保证是最新的。

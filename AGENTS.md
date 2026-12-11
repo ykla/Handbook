@@ -1,6 +1,6 @@
-# CLAUDE.md
+# AGENTS.md
 
-This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
+This file provides guidance to AI coding agents when working with code in this repository.
 
 ## 仓库概览
 
@@ -22,12 +22,14 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 需要进一步核查时，才参考 <https://docs.freebsd.org/en/books/handbook/book/>。
 
+离线对照基准可放在 `.work/source/en/`（`content/` 原文与 `images/` 图片，已被 `.gitignore` 排除），逐章对照时优先使用本地基准。
+
 ## 内容架构
 
 ### 核心文件
 
 - **`SUMMARY.md`** — 全书唯一数据源，定义完整目录结构和导航树。GitBook 用它来生成侧边栏。 **第一行 `# Table of contents` 绝对不能变更** ，否则 GitBook 同步失效。
-- **`mu-lu.md`** — 由 `mulu.yml` CI 工作流从 `SUMMARY.md` 自动复制生成，**不要手动编辑** 。
+- **`mu-lu.md`** — 通常由 `mulu.yml` CI 工作流从 `SUMMARY.md` 自动复制生成，**不要手动编辑**。在不触发 CI 的本地修订中，若改动了 `SUMMARY.md`，必须手动将其同步为与 `SUMMARY.md` 完全一致。
 - **`yi-zhe-shuo-ming.md`** — 术语翻译对照表，所有术语翻译以此为准。
 - **`CHANGELOG.md`** — 编辑日志，记录翻译进度和同步上游的 commit。
 
@@ -85,8 +87,8 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ### 术语
 
-- `Ports` 保持英文不翻译，且保持首字母大写（注意区分真正的“端口”）禁止机械替换。
-- “Jail” 保持英文（不翻译为“监狱”、“监牢”）禁止机械替换。
+- `Ports` 保持英文不翻译；集合/复数写作 `Ports`，单个软件写作 `Port`（首字母大写 P），注意区分真正的“端口”。禁止机械替换。
+- `jail` 保持英文（不翻译为“监狱”、“监牢”），正文一般小写 `jail`（标题/H1 除外）。禁止机械替换。
 - “拷贝” → “复制”，“壳/外壳” → “shell”。禁止机械替换。
 - 第二人称一律使用“你”而非“您”
 - `pkgbase` 保持英文不翻译（禁止译为“打包基系统”等任何中文形式），相关概念可表述为“基本系统的软件包”。
@@ -108,7 +110,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 1. 参考官方英文手册原文进行人工校对
 2. 提交 PR 到 main 分支
 
-### 翻译校对工作流程（Claude Code）
+### 翻译校对工作流程（AI 代理）
 
 对已翻译章节进行质量审校时，参考以下步骤：
 

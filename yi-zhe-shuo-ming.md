@@ -20,7 +20,7 @@
 | Installing Applications: Packages and Ports | 安装应用程序：软件包和 Ports | |
 | Internet | 互联网 | 无需加“公开”，互联网在理论上本就是开放的 |
 | issue command | 执行命令 | 不是“发出” |
-| jail | jail | 一般应该小写 |
+| jail | jail | 保持英文，正文一般小写（标题除外） |
 | Kernel Limits | 内核参数 | [内核限制实际上就是内核参数](https://eloquence.marxmeier.com/sdb/html/linux_limits.html) |
 | key bindings | 组合键 | |
 | keymap | 键盘布局 | |
@@ -44,7 +44,7 @@
 | PAE（Physical Address Extension） | 物理地址扩展 | |
 | partition schemes | 分区表/分区方案 | |
 | per-user calls | 每用户调用数 | |
-| Ports Collection | Ports | `Collection` 似乎看起来无用。Ports Collection 实际上就是 Ports，但是单个的软件则为 port |
+| Ports Collection | Ports | `Collection` 似乎看起来无用。Ports Collection 实际上就是 Ports；单个软件写作 Port（首字母大写 P） |
 | ports skeleton | ports 框架 | |
 | ports tree | 树无意义，不翻译 | |
 | principal | 主体 | Kerberos |

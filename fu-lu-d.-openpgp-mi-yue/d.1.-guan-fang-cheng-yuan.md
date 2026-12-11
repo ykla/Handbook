@@ -242,7 +242,7 @@ nYwO46v5SlzGqTwEN/UBfTkKPklVNgeOMn7fgjziEtMmtBlb7ws=
 -----END PGP PUBLIC KEY BLOCK-----
 ```
 
-### D.1.2. 核心团队秘书
+## D.1.2. 核心团队秘书
 
 ```sh
 pub   rsa4096/4D632518C3546B05 2024-02-17 [SC] [expires: 2028-02-08]
@@ -318,7 +318,7 @@ GRFZYciqIoG4n3tl8Pob15vFlVqk47rRqg==
 -----END PGP PUBLIC KEY BLOCK-----
 ```
 
-### D.1.3. Ports 管理团队秘书
+## D.1.3. Ports 管理团队秘书
 
 ```sh
 pub   ed25519/E3C401F60D709D59 2023-03-06 [SC] [expires: 2027-03-05]
@@ -362,7 +362,7 @@ c7LnZycSRmbFiwEAndCMpAGOhDW8iVgDd0wLQq/ZMPe+xccfG1b3zFH2EgE=
 -----END PGP PUBLIC KEY BLOCK-----
 ```
 
-### D.1.4. `doceng-secretary@FreeBSD.org`
+## D.1.4. `doceng-secretary@FreeBSD.org`
 
 ```sh
 pub   rsa2048/E1C03580AEB45E58 2019-10-31 [SC] [expires: 2022-10-30]

@@ -320,7 +320,7 @@ ACPI 表，提供系统基本配置信息。
 
 `File Transfer Protocol`
 
-TCP/IP 网络上用于传输文件的高级协议族成员之一。
+一种建立在 TCP 之上的高层协议族成员，可用于在 TCP/IP 网络上传输文件。
 
 `Fixed ACPI Description Table`
 
@@ -414,7 +414,7 @@ IP 协议第 4 版，使用 32 位地址。此版本仍是使用最广泛的版�
 
 输入/输出。
 
-`Intel's ASL compiler`
+`Intel’s ASL compiler`
 
 Intel 的编译器，用于将 ASL 转换为 AML。
 
@@ -430,7 +430,7 @@ Intel 的编译器，用于将 ASL 转换为 AML。
 
 `Internet Protocol`
 
-互联网上的基本数据传输协议，是 TCP/IP 协议栈的核心组成部分。最初由美国国防部开发。没有互联网协议，互联网不会是如今的样子。更多信息，请参阅 [RFC 791](https://www.rfc-editor.org/rfc/rfc791.txt)。
+在互联网上传输数据包的基本协议，是 TCP/IP 协议栈的核心组成部分。最初由美国国防部开发。没有互联网协议，互联网不会是如今的样子。更多信息，请参阅 [RFC 791](https://www.rfc-editor.org/rfc/rfc791.txt)。
 
 `Internet Service Provider`
 
@@ -514,7 +514,7 @@ Intel 的编译器，用于将 ASL 转换为 AML。
 
 `Lock Order Reversal`
 
-FreeBSD 内核使用多个资源锁来协调对这些资源的争用。FreeBSD-CURRENT 内核中包含一个运行时锁诊断系统（在发布版本中移除），名为 [witness(4)](https://man.freebsd.org/cgi/man.cgi?query=witness&sektion=4&format=html)，用于检测锁错误可能导致的死锁。（[witness(4)](https://man.freebsd.org/cgi/man.cgi?query=witness&sektion=4&format=html) 实际上偏保守，因此可能产生误报。）真正的正报表示“如果运气不好，这里本来会死锁”。真正的 LOR 通常会迅速修复，因此在向邮件列表发帖之前，请先查阅 <https://lists.FreeBSD.org/subscription/freebsd-current> 和 [LORs Seen](https://sources.zabbadoz.net/freebsd/lor.html) 页面。
+FreeBSD 内核使用多个资源锁来协调对这些资源的争用。FreeBSD-CURRENT 内核中包含一个运行时锁诊断系统（在发布版本中移除），名为 [witness(4)](https://man.freebsd.org/cgi/man.cgi?query=witness&sektion=4&format=html)，用于检测锁错误可能导致的死锁。（[witness(4)](https://man.freebsd.org/cgi/man.cgi?query=witness&sektion=4&format=html) 实际上偏保守，因此可能产生误报。）真阳性报告表示“如果运气不好，这里本来会死锁”。真阳性 LOR 通常会迅速修复，因此在向邮件列表发帖之前，请先查阅 [https://lists.FreeBSD.org/subscription/freebsd-current](https://lists.FreeBSD.org/subscription/freebsd-current) 和 [LORs Seen](https://sources.zabbadoz.net/freebsd/lor.html) 页面。
 
 ## M
 
